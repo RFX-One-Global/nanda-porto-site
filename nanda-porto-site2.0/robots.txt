@@ -1,3 +1,0 @@
-# PRÉVIA: bloqueia o Google enquanto o site não é oficial. Troque por "Allow: /" (ou apague este arquivo) no lançamento.
-User-agent: *
-Disallow: /
