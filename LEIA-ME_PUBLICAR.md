@@ -25,3 +25,10 @@ O site está marcado como **noindex** (o Google não lista). Isso está em 4 lug
 2. Antes de mexer no domínio, veja o que ele já usa hoje (e-mail, outro site). Só então conecte em *Custom domains* no Cloudflare Pages.
 3. Troque os textos entre colchetes (nomes/notas dos produtos), as fotos "Adicionar foto aqui", e o link da Shopee e do Facebook.
 4. **Fonte Brittany:** o arquivo veio como "uso pessoal". Para site de cliente em produção, compre a licença comercial.
+
+## Atualizar um site que já está no ar
+Envie para o GitHub os arquivos novos por cima dos antigos (pode arrastar a pasta inteira e confirmar o commit). O Cloudflare publica sozinho em cerca de 30 segundos.
+Esta versão adicionou a pasta `fonts/` com as fontes do site (antes vinham do Google) e a foto `img/hero-1-800.jpg`: envie essas também.
+
+## Modo leve no celular
+Em telas de até 860 px o site roda mais leve de propósito: o hero mostra uma foto fixa (no computador as 3 fotos trocam) e não há animações ao rolar. Isso evita travadas em celulares mais fracos. Para reativar, apague o bloco "MODO LEVE" do `style.css` e a condição `matchMedia` do `<script>` no começo do `index.html`.
